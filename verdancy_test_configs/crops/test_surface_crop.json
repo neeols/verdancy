@@ -1,0 +1,42 @@
+{
+  "id": "test_surface_crop",
+  "displayName": "Test Surface Crop",
+  "kind": "surface_crop",
+  "textures": {
+    "seedTexture": "minecraft:item/cocoa_beans",
+    "cropTexture": "minecraft:block/cocoa_stage",
+    "surfaceTexture": "minecraft:block/cocoa_stage"
+  },
+  "growth": {
+    "stages": 4,
+    "baseScale": 0.45,
+    "maxScale": 0.95,
+    "matureScale": 1.0,
+    "useEaseScaling": true,
+    "randomTickChance": 4,
+    "bonemealable": true,
+    "minHarvestCount": 1,
+    "maxHarvestCount": 2,
+    "harvestItemId": "minecraft:cocoa_beans"
+  },
+  "allowedSurfaceBlocks": [
+    "minecraft:jungle_log",
+    "minecraft:stripped_jungle_log"
+  ],
+  "recipe": {
+    "enabled": false,
+    "outputItemIds": ["minecraft:brown_dye"]
+  },
+  "worldgen": {
+    "enabled": true,
+    "chance": 0.20,
+    "tries": 3,
+    "clusterRadius": 4,
+    "density": 10,
+    "biomeTags": ["minecraft:is_jungle"],
+    "attachmentBlocks": [
+      "minecraft:jungle_log",
+      "minecraft:stripped_jungle_log"
+    ]
+  }
+}

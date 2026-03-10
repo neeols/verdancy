@@ -1,0 +1,57 @@
+{
+  "id": "emergent_test_plant",
+  "displayName": "Emergent Test Plant",
+  "type": "emergent",
+  "maxAge": 0,
+  "walkable": false,
+  "textures": {
+    "seedTexture": "minecraft:item/sugar_cane",
+    "cropStageTextures": [],
+    "lowerTexture": "minecraft:block/sugar_cane",
+    "upperTexture": null,
+    "stageMappingMode": "direct"
+  },
+  "drops": [
+    {
+      "itemId": "verdancy:emergent_test_plant",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 1,
+      "requiresMaturity": false
+    }
+  ],
+  "worldgen": {
+    "enabled": true,
+    "biomes": [],
+    "biomeTags": [
+      "minecraft:is_overworld"
+    ],
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "patchSize": 8,
+    "tries": 3,
+    "chance": 0.5,
+    "clusterRadius": 3,
+    "minY": 50,
+    "maxY": 100,
+    "minWaterDepth": 1,
+    "maxWaterDepth": 1,
+    "placement": "above_water",
+    "allowedSupportBlocks": [
+      "minecraft:dirt",
+      "minecraft:grass_block",
+      "minecraft:clay",
+      "minecraft:sand",
+      "minecraft:mud"
+    ],
+    "forbiddenSupportBlocks": [],
+    "requireSkyAccess": false,
+    "requireNaturalBiomes": false,
+    "requireShoreProximity": true,
+    "minTemperature": 0.0,
+    "maxTemperature": 2.0,
+    "minDownfall": 0.0,
+    "maxDownfall": 1.0
+  }
+}

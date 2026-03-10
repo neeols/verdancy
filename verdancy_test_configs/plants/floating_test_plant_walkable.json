@@ -1,0 +1,51 @@
+{
+  "id": "floating_test_plant_walkable",
+  "displayName": "Floating Test Plant Walkable",
+  "type": "floating",
+  "maxAge": 0,
+  "walkable": true,
+  "textures": {
+    "seedTexture": "minecraft:block/lily_pad",
+    "cropStageTextures": [],
+    "lowerTexture": "minecraft:block/lily_pad",
+    "upperTexture": null,
+    "stageMappingMode": "direct"
+  },
+  "drops": [
+    {
+      "itemId": "verdancy:floating_test_plant_walkable",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 1,
+      "requiresMaturity": false
+    }
+  ],
+    "worldgen": {
+    "enabled": true,
+    "biomes": [],
+    "biomeTags": [
+      "minecraft:is_overworld"
+    ],
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "patchSize": 4,
+    "tries": 2,
+    "chance": 0.35,
+    "clusterRadius": 2,
+    "minY": 48,
+    "maxY": 100,
+    "minWaterDepth": 1,
+    "maxWaterDepth": 6,
+    "placement": "water_surface",
+    "allowedSupportBlocks": [],
+    "forbiddenSupportBlocks": [],
+    "requireSkyAccess": false,
+    "requireNaturalBiomes": false,
+    "requireShoreProximity": false,
+    "minTemperature": 0.0,
+    "maxTemperature": 2.0,
+    "minDownfall": 0.0,
+    "maxDownfall": 1.0
+  }
+}

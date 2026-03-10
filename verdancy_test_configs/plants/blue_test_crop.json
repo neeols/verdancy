@@ -1,0 +1,62 @@
+{
+  "id": "blue_test_crop",
+  "displayName": "Blue Test Crop",
+  "type": "crop",
+  "maxAge": 7,
+  "textures": {
+    "seedTexture": "minecraft:item/beetroot_seeds",
+    "cropStageTextures": [
+      "minecraft:block/beetroots_stage0",
+      "minecraft:block/beetroots_stage1",
+      "minecraft:block/beetroots_stage2",
+      "minecraft:block/beetroots_stage3"
+    ],
+    "stageMappingMode": "final_stage_reserved"
+  },
+  "drops": [
+    {
+      "itemId": "minecraft:diamond",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 1,
+      "requiresMaturity": true
+    },
+    {
+      "itemId": "verdancy:blue_test_crop_seeds",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 3,
+      "requiresMaturity": false
+    }
+  ],
+  "worldgen": {
+    "enabled": true,
+    "biomes": [],
+    "biomeTags": [
+      "minecraft:is_overworld"
+    ],
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "patchSize": 4,
+    "tries": 3,
+    "chance": 0.3,
+    "clusterRadius": 3,
+    "minY": 55,
+    "maxY": 110,
+    "minWaterDepth": 0,
+    "maxWaterDepth": 0,
+    "placement": "on_ground",
+    "allowedSupportBlocks": [
+      "minecraft:farmland"
+    ],
+    "forbiddenSupportBlocks": [],
+    "requireSkyAccess": true,
+    "requireNaturalBiomes": false,
+    "requireShoreProximity": false,
+    "minTemperature": 0.0,
+    "maxTemperature": 2.0,
+    "minDownfall": 0.0,
+    "maxDownfall": 1.0
+  }
+}

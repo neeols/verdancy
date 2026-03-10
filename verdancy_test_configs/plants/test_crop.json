@@ -1,0 +1,66 @@
+{
+  "id": "test_crop",
+  "displayName": "Test Crop",
+  "type": "crop",
+  "maxAge": 7,
+  "textures": {
+    "seedTexture": "minecraft:item/wheat_seeds",
+    "cropStageTextures": [
+      "minecraft:block/wheat_stage0",
+      "minecraft:block/wheat_stage1",
+      "minecraft:block/wheat_stage2",
+      "minecraft:block/wheat_stage3",
+      "minecraft:block/wheat_stage4",
+      "minecraft:block/wheat_stage5",
+      "minecraft:block/wheat_stage6",
+      "minecraft:block/wheat_stage7"
+    ],
+    "stageMappingMode": "direct"
+  },
+  "drops": [
+    {
+      "itemId": "minecraft:wheat",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 1,
+      "requiresMaturity": true
+    },
+    {
+      "itemId": "verdancy:test_crop_seeds",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 3,
+      "requiresMaturity": false
+    }
+  ],
+  "worldgen": {
+    "enabled": true,
+    "biomes": [],
+    "biomeTags": [
+      "minecraft:is_overworld"
+    ],
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "patchSize": 4,
+    "tries": 3,
+    "chance": 0.35,
+    "clusterRadius": 3,
+    "minY": 55,
+    "maxY": 110,
+    "minWaterDepth": 0,
+    "maxWaterDepth": 0,
+    "placement": "on_ground",
+    "allowedSupportBlocks": [
+      "minecraft:farmland"
+    ],
+    "forbiddenSupportBlocks": [],
+    "requireSkyAccess": true,
+    "requireNaturalBiomes": false,
+    "requireShoreProximity": false,
+    "minTemperature": 0.0,
+    "maxTemperature": 2.0,
+    "minDownfall": 0.0,
+    "maxDownfall": 1.0
+  }
+}

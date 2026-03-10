@@ -1,0 +1,47 @@
+{
+  "id": "test_gourd_crop",
+  "displayName": "Test Gourd Crop",
+  "kind": "gourd_crop",
+  "textures": {
+    "seedTexture": "minecraft:item/pumpkin_seeds",
+    "cropTexture": "minecraft:block/pumpkin_stem",
+    "surfaceTexture": "minecraft:block/pumpkin_stem"
+  },
+  "growth": {
+    "stages": 4,
+    "baseScale": 0.35,
+    "maxScale": 0.85,
+    "matureScale": 0.85,
+    "useEaseScaling": true,
+    "randomTickChance": 4,
+    "bonemealable": true,
+    "minHarvestCount": 1,
+    "maxHarvestCount": 2,
+    "harvestItemId": "minecraft:pumpkin_seeds",
+    "fruitBlockId": "minecraft:pumpkin"
+  },
+  "allowedGroundBlocks": [
+    "minecraft:grass_block",
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:podzol",
+    "minecraft:farmland"
+  ],
+  "recipe": {
+    "enabled": true,
+    "outputItemIds": [
+      "verdancy:test_gourd_crop_seeds",
+      "verdancy:test_gourd_crop_seeds",
+      "verdancy:test_gourd_crop_seeds",
+      "verdancy:test_gourd_crop_seeds"
+    ]
+  },
+  "worldgen": {
+    "enabled": true,
+    "chance": 0.15,
+    "tries": 3,
+    "clusterRadius": 4,
+    "density": 8,
+    "biomeTags": ["minecraft:is_overworld"]
+  }
+}

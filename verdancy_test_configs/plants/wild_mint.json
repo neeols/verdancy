@@ -1,0 +1,47 @@
+{
+  "id": "wild_mint",
+  "displayName": "Wild Mint",
+  "type": "ground",
+  "maxAge": 0,
+  "textures": {
+    "seedTexture": "minecraft:item/wheat_seeds",
+    "lowerTexture": "minecraft:block/fern",
+    "stageMappingMode": "direct"
+  },
+  "drops": [
+    {
+      "itemId": "verdancy:wild_mint",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 1,
+      "requiresMaturity": false
+    }
+  ],
+  "worldgen": {
+    "enabled": true,
+    "placement": "on_ground",
+    "patchSize": 5,
+    "tries": 4,
+    "chance": 0.45,
+    "clusterRadius": 3,
+    "biomeTags": [
+      "minecraft:is_overworld"
+    ],
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "minY": 50,
+    "maxY": 140,
+    "minWaterDepth": 0,
+    "maxWaterDepth": 0,
+    "allowedSupportBlocks": [],
+    "forbiddenSupportBlocks": [],
+    "requireSkyAccess": true,
+    "requireNaturalBiomes": false,
+    "requireShoreProximity": false,
+    "minTemperature": 0.0,
+    "maxTemperature": 2.0,
+    "minDownfall": 0.0,
+    "maxDownfall": 1.0
+  }
+}

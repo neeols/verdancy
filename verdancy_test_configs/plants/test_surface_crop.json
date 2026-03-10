@@ -1,0 +1,49 @@
+{
+  "id": "test_surface_crop",
+  "displayName": "Test Surface Crop",
+  "type": "surface_crop",
+
+  "maxAge": 3,
+
+  "textures": {
+    "seedTexture": "verdancy:item/test_surface_seed",
+    "lowerTexture": "verdancy:block/test_surface_crop",
+    "stageMappingMode": "direct"
+  },
+
+  "surfaceAttachment": {
+    "allowedBlocks": [
+      "minecraft:jungle_log",
+      "minecraft:oak_log",
+      "minecraft:spruce_log",
+      "minecraft:birch_log"
+    ]
+  },
+
+  "drops": [
+    {
+      "itemId": "minecraft:cocoa_beans",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 3,
+      "requiresMaturity": false
+    }
+  ],
+
+  "worldgen": {
+    "enabled": true,
+    "placement": "on_surface",
+
+    "patchSize": 2,
+    "tries": 1,
+    "chance": 0.01,
+    "clusterRadius": 1,
+
+    "biomeTags": [
+      "minecraft:is_jungle"
+    ],
+
+    "minY": 60,
+    "maxY": 120
+  }
+}

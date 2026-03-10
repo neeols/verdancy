@@ -1,0 +1,70 @@
+{
+  "id": "submerged_carrot_crop",
+  "displayName": "Submerged Carrot Crop",
+  "type": "submerged_crop",
+  "maxAge": 7,
+  "walkable": false,
+  "textures": {
+    "seedTexture": "minecraft:item/carrot",
+    "cropStageTextures": [
+      "minecraft:block/carrots_stage0",
+      "minecraft:block/carrots_stage1",
+      "minecraft:block/carrots_stage2",
+      "minecraft:block/carrots_stage3"
+    ],
+    "lowerTexture": null,
+    "upperTexture": null,
+    "stageMappingMode": "final_stage_reserved"
+  },
+  "drops": [
+    {
+      "itemId": "minecraft:carrot",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 1,
+      "requiresMaturity": true
+    },
+    {
+      "itemId": "verdancy:submerged_carrot_crop_seeds",
+      "chance": 1.0,
+      "minCount": 1,
+      "maxCount": 3,
+      "requiresMaturity": false
+    }
+  ],
+  "worldgen": {
+    "enabled": true,
+    "biomes": [],
+    "biomeTags": [
+      "minecraft:is_overworld"
+    ],
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "patchSize": 4,
+    "tries": 3,
+    "chance": 0.4,
+    "clusterRadius": 2,
+    "minY": 40,
+    "maxY": 90,
+    "minWaterDepth": 2,
+    "maxWaterDepth": 8,
+    "placement": "underwater",
+    "allowedSupportBlocks": [
+      "minecraft:dirt",
+      "minecraft:clay",
+      "minecraft:sand",
+      "minecraft:gravel",
+      "minecraft:mud",
+      "minecraft:farmland"
+    ],
+    "forbiddenSupportBlocks": [],
+    "requireSkyAccess": false,
+    "requireNaturalBiomes": false,
+    "requireShoreProximity": false,
+    "minTemperature": 0.0,
+    "maxTemperature": 2.0,
+    "minDownfall": 0.0,
+    "maxDownfall": 1.0
+  }
+}
