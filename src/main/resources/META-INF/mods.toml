@@ -6,9 +6,10 @@ license="All Rights Reserved"
 modId="verdancy"
 version="1.0"
 displayName="Verdancy"
+logoFile="logo.png"
 authors="neeols"
 description='''
-Verdancy
+JSON-configurable custom plants for Minecraft 1.20.1.
 '''
 
 [[dependencies.verdancy]]

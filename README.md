@@ -1,5 +1,5 @@
 
-<img width="4000" height="1500" alt="download (7)" src="https://github.com/user-attachments/assets/8e7d9bb5-130b-4b6d-b0df-20eeb63ac43a" />
+<img width="4000" height="1500" alt="Verdancy Thumbnail" src="https://github.com/user-attachments/assets/8e7d9bb5-130b-4b6d-b0df-20eeb63ac43a" />
 
 **JSON-configurable custom plants for Minecraft 1.20.1 (Forge).**
 
@@ -231,4 +231,4 @@ Verdancy is a strong fit for mod authors and pack developers who want:
 ---
 
 See the API/reference file for the full JSON field reference, enums, defaults, and behaviour notes.
-<img width="256" height="256" alt="VerdancyLogoLarge" src="https://github.com/user-attachments/assets/53f49324-896a-4bab-8da2-dcebb9b16503" />
+<img width="256" height="256" alt="Verdancy Logo Large" src="https://github.com/user-attachments/assets/53f49324-896a-4bab-8da2-dcebb9b16503" />
